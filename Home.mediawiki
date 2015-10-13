@@ -1,18 +1,23 @@
 Welcome to the L3SM-Prototype wiki!
 
 1. Background
+
 1.1 Service Models in IETF
+
 The purpose of network system configuration is to allow the deployment of services requested by customers across networks. Essentially, these services are built from a combination of network elements and protocol configuration. However, they are presented to service customers in a more abstract way.
 
 To facilitate service automation control and configuration more automatic and much simpler, service models are proposed and specified in IETF to help customers express their service requirements as well as operators configure their networks per these requirements. Service Models are created to describe the characteristics of a service, as agreed upon with consumers of that service while Network Models describe the configuration, state data and operations of a network device as defined by the vendor of that device. The detailed explanation can be found in [1].
 
 1.2 The Layer 3 VPN Service Model
+
 The Layer 3 VPN service model is such a service model aimed to provide an abstracted view of a Layer 3 IP VPN service configuration components, which can be further broken down into specific Network Element data models to configure the involved network elements to perform the service. 
 
 As described in [I.D-ietf-l3sm-l3vpn-service-model], a typical usage is to use this model as an input for an orchestration layer who will be responsible to translate it to orchestrated configuration of network elements who will be part of the service. The network elements can be routers, but also servers (like AAA), and not limited to these examples.  The configuration of network elements MAY be done by CLI, or by NetConf/RestConf coupled with specific configuration YANG data models (BGP, VRF, BFD ...) or any other way.
  
 2. Experimental system: The ALPS
+
 The ALPS system is a service model-based automatic network management system which implements the L3VPN Service Model defined in IETF L3SM Working Group to provide L3 VPN services for users. It can also be considered as a demonstration of L3SM work in IETF.  More services models can be installed and implemented in this demo system to provide automatic service management for users.
 
 Reference
+
 [1]	Bogdanovic, D., Claise, B., Moberg, C., “YANG model classification”, draft-bogdanovic-netmod-yang-model-classification-03 (work in progress), June 3, 2015.
